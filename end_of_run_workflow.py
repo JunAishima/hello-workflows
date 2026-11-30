@@ -1,9 +1,4 @@
-import traceback
-
 from prefect import task, flow, get_run_logger
-from prefect.blocks.notifications import SlackWebhook
-from prefect.context import FlowRunContext
-from prefect.settings import PREFECT_UI_URL
 
 CATALOG_NAME = "tst"
 
