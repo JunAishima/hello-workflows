@@ -1,14 +1,10 @@
-# {endstation or TLA}-workflows
+# hello-workflows
 
-> Replace all instances of {endstation or TLA} with the name of the endstation
-> or the **lower-case** three-letter acronym of the beamline, if an endstation
-> name does not apply. Finally, delete all instructions -- lines that start with
-> `>`
-
-> Choose one of the following descriptions; delete the other.
-
-For beamlines with endstations: "Repository of workflows for the {endstation}
-endstation of the {TLA} beamline."
-
-For beamlines without endstations: "Repository of workflows for the {TLA}
-beamline."
+This is a simplified workflows repo designed to print out a message when a
+deployment is run, and in particular to test the Prefect relay system without
+exercising the worker host unnecessarily. The names of the workflow file and
+flow match production, so that the entrypoint does not need to be changed from
+production. Using this repo only requires installing the deployment file
+`prefect.yaml` here, where the workspace must be set to the desired workspace
+(via `pixi run prefect cloud workspace set`), and deployment name must be edited
+in `prefect.yaml`.
