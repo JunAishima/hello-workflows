@@ -11,5 +11,6 @@ def log_completion(dry_run=False):
 
 @flow
 def end_of_run_workflow(stop_doc, api_key=None, dry_run=False):
-    print("Hello, world!")
+    logger = get_run_logger()
+    logger.info("Hello, world!")
     return True
